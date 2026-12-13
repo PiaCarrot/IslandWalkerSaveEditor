@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+    <AssemblyName>PKHeX</AssemblyName>
+    <ApplicationIcon>../PKHeX.WinForms/Resources/icon.ico</ApplicationIcon>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../PKHeX.Core/Saves/IslandWalkerSave.cs" />
+    <Compile Include="../PKHeX.WinForms/Controls/IslandWalker/*.cs" />
+    <Compile Include="../PKHeX.WinForms/Controls/Slots/PokeGrid.cs" />
+    <Compile Include="../PKHeX.WinForms/Controls/Slots/PokeGrid.Designer.cs" />
+    <Compile Include="../PKHeX.WinForms/Controls/PKM Editor/SelectablePictureBox.cs" />
+    <EmbeddedResource Include="../PKHeX.WinForms/Resources/IslandWalker.tsv" LogicalName="IslandWalker.tsv" />
+    <EmbeddedResource Include="../PKHeX.WinForms/Resources/IslandWalkerFrontSprites.gz" LogicalName="IslandWalkerFrontSprites.gz" />
+    <EmbeddedResource Include="../PKHeX.WinForms/Resources/IslandWalkerLearnsets.bin" LogicalName="IslandWalkerLearnsets.bin" />
+  </ItemGroup>
+</Project>

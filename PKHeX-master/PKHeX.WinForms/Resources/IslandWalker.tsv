@@ -1,0 +1,1755 @@
+Species	1	Bulbasaur
+Species	2	Ivysaur
+Species	3	Venusaur
+Species	4	Charmander
+Species	5	Charmeleon
+Species	6	Charizard
+Species	7	Squirtle
+Species	8	Wartortle
+Species	9	Blastoise
+Species	10	Caterpie
+Species	11	Metapod
+Species	12	Butterfree
+Species	13	Weedle
+Species	14	Kakuna
+Species	15	Beedrill
+Species	16	Pidgey
+Species	17	Pidgeotto
+Species	18	Pidgeot
+Species	19	Rattata
+Species	20	Raticate
+Species	21	Spearow
+Species	22	Fearow
+Species	23	Ekans
+Species	24	Arbok
+Species	25	Pikachu
+Species	26	Raichu
+Species	27	Sandshrew
+Species	28	Sandslash
+Species	29	Nidoran F
+Species	30	Nidorina
+Species	31	Nidoqueen
+Species	32	Nidoran M
+Species	33	Nidorino
+Species	34	Nidoking
+Species	35	Clefairy
+Species	36	Clefable
+Species	37	Vulpix
+Species	38	Ninetales
+Species	39	Jigglypuff
+Species	40	Wigglytuff
+Species	41	Zubat
+Species	42	Golbat
+Species	43	Oddish
+Species	44	Gloom
+Species	45	Vileplume
+Species	46	Paras
+Species	47	Parasect
+Species	48	Venonat
+Species	49	Venomoth
+Species	50	Diglett
+Species	51	Dugtrio
+Species	52	Meowth
+Species	53	Persian
+Species	54	Psyduck
+Species	55	Golduck
+Species	56	Mankey
+Species	57	Primeape
+Species	58	Growlithe
+Species	59	Arcanine
+Species	60	Poliwag
+Species	61	Poliwhirl
+Species	62	Poliwrath
+Species	63	Abra
+Species	64	Kadabra
+Species	65	Alakazam
+Species	66	Machop
+Species	67	Machoke
+Species	68	Machamp
+Species	69	Bellsprout
+Species	70	Weepinbell
+Species	71	Victreebel
+Species	72	Tentacool
+Species	73	Tentacruel
+Species	74	Geodude
+Species	75	Graveler
+Species	76	Golem
+Species	77	Ponyta
+Species	78	Rapidash
+Species	79	Slowpoke
+Species	80	Slowbro
+Species	81	Magnemite
+Species	82	Magneton
+Species	83	Farfetch D
+Species	84	Doduo
+Species	85	Dodrio
+Species	86	Seel
+Species	87	Dewgong
+Species	88	Grimer
+Species	89	Muk
+Species	90	Shellder
+Species	91	Cloyster
+Species	92	Gastly
+Species	93	Haunter
+Species	94	Gengar
+Species	95	Onix
+Species	96	Drowzee
+Species	97	Hypno
+Species	98	Krabby
+Species	99	Kingler
+Species	100	Voltorb
+Species	101	Electrode
+Species	102	Exeggcute
+Species	103	Exeggutor
+Species	104	Cubone
+Species	105	Marowak
+Species	106	Hitmonlee
+Species	107	Hitmonchan
+Species	108	Lickitung
+Species	109	Koffing
+Species	110	Weezing
+Species	111	Rhyhorn
+Species	112	Rhydon
+Species	113	Chansey
+Species	114	Tangela
+Species	115	Kangaskhan
+Species	116	Horsea
+Species	117	Seadra
+Species	118	Goldeen
+Species	119	Seaking
+Species	120	Staryu
+Species	121	Starmie
+Species	122	Mr  Mime
+Species	123	Scyther
+Species	124	Jynx
+Species	125	Electabuzz
+Species	126	Magmar
+Species	127	Pinsir
+Species	128	Tauros
+Species	129	Magikarp
+Species	130	Gyarados
+Species	131	Lapras
+Species	132	Ditto
+Species	133	Eevee
+Species	134	Vaporeon
+Species	135	Jolteon
+Species	136	Flareon
+Species	137	Porygon
+Species	138	Omanyte
+Species	139	Omastar
+Species	140	Kabuto
+Species	141	Kabutops
+Species	142	Aerodactyl
+Species	143	Snorlax
+Species	144	Articuno
+Species	145	Zapdos
+Species	146	Moltres
+Species	147	Dratini
+Species	148	Dragonair
+Species	149	Dragonite
+Species	150	Mewtwo
+Species	151	Chikorita
+Species	152	Bayleef
+Species	153	Meganium
+Species	154	Cyndaquil
+Species	155	Quilava
+Species	156	Typhlosion
+Species	157	Totodile
+Species	158	Croconaw
+Species	159	Feraligatr
+Species	160	Sentret
+Species	161	Furret
+Species	162	Hoothoot
+Species	163	Noctowl
+Species	164	Ledyba
+Species	165	Ledian
+Species	166	Spinarak
+Species	167	Ariados
+Species	168	Crobat
+Species	169	Chinchou
+Species	170	Lanturn
+Species	171	Pichu
+Species	172	Cleffa
+Species	173	Igglybuff
+Species	174	Togepi
+Species	175	Togetic
+Species	176	Natu
+Species	177	Xatu
+Species	178	Mareep
+Species	179	Flaaffy
+Species	180	Ampharos
+Species	181	Bellossom
+Species	182	Marill
+Species	183	Azumarill
+Species	184	Sudowoodo
+Species	185	Politoed
+Species	186	Hoppip
+Species	187	Skiploom
+Species	188	Jumpluff
+Species	189	Aipom
+Species	190	Sunkern
+Species	191	Sunflora
+Species	192	Yanma
+Species	193	Wooper
+Species	194	Quagsire
+Species	195	Espeon
+Species	196	Umbreon
+Species	197	Murkrow
+Species	198	Slowking
+Species	199	Misdreavus
+Species	200	Wobbuffet
+Species	201	Girafarig
+Species	202	Pineco
+Species	203	Forretress
+Species	204	Dunsparce
+Species	205	Gligar
+Species	206	Steelix
+Species	207	Snubbull
+Species	208	Granbull
+Species	209	Qwilfish
+Species	210	Scizor
+Species	211	Shuckle
+Species	212	Heracross
+Species	213	Sneasel
+Species	214	Teddiursa
+Species	215	Ursaring
+Species	216	Slugma
+Species	217	Magcargo
+Species	218	Swinub
+Species	219	Piloswine
+Species	220	Corsola
+Species	221	Remoraid
+Species	222	Octillery
+Species	223	Delibird
+Species	224	Mantine
+Species	225	Skarmory
+Species	226	Houndour
+Species	227	Houndoom
+Species	228	Kingdra
+Species	229	Phanpy
+Species	230	Donphan
+Species	231	Porygon2
+Species	232	Stantler
+Species	233	Smeargle
+Species	234	Tyrogue
+Species	235	Hitmontop
+Species	236	Smoochum
+Species	237	Elekid
+Species	238	Magby
+Species	239	Miltank
+Species	240	Blissey
+Species	241	Raikou
+Species	242	Entei
+Species	243	Suicune
+Species	244	Larvitar
+Species	245	Pupitar
+Species	246	Tyranitar
+Species	247	Lugia
+Species	248	Ho Oh
+Species	249	Celebi
+Species	250	Poochyena
+Species	251	Mightyena
+Species	252	Zigzagoon
+Species	253	Linoone
+Species	254	Wingull
+Species	255	Pelipper
+Species	256	Ralts
+Species	257	Kirlia
+Species	258	Gardevoir
+Species	259	Shroomish
+Species	260	Breloom
+Species	261	Nincada
+Species	262	Ninjask
+Species	263	Shedinja
+Species	264	Azurill
+Species	265	Aron
+Species	266	Lairon
+Species	267	Aggron
+Species	268	Carvanha
+Species	269	Sharpedo
+Species	270	Wailmer
+Species	271	Wailord
+Species	272	Numel
+Species	273	Camerupt
+Species	274	Spoink
+Species	275	Grumpig
+Species	276	Spinda
+Species	277	Trapinch
+Species	278	Vibrava
+Species	279	Flygon
+Species	280	Swablu
+Species	281	Altaria
+Species	282	Zangoose
+Species	283	Seviper
+Species	284	Feebas
+Species	285	Milotic
+Species	286	Kecleon
+Species	287	Shuppet
+Species	288	Banette
+Species	289	Duskull
+Species	290	Dusclops
+Species	291	Tropius
+Species	292	Chimecho
+Species	293	Wynaut
+Species	294	Snorunt
+Species	295	Glalie
+Species	296	Spheal
+Species	297	Sealeo
+Species	298	Walrein
+Species	299	Relicanth
+Species	300	Luvdisc
+Species	301	Latias
+Species	302	Latios
+Species	303	Shinx
+Species	304	Luxio
+Species	305	Luxray
+Species	306	Cherubi
+Species	307	Cherrim
+Species	308	Ambipom
+Species	309	Mismagius
+Species	310	Honchkrow
+Species	311	Chingling
+Species	312	Bonsly
+Species	313	Mime Jr
+Species	314	Happiny
+Species	315	Chatot
+Species	316	Munchlax
+Species	317	Riolu
+Species	318	Lucario
+Species	319	Croagunk
+Species	320	Toxicroak
+Species	321	Carnivine
+Species	322	Finneon
+Species	323	Lumineon
+Species	324	Mantyke
+Species	325	Weavile
+Species	326	Magnezone
+Species	327	Lickilicky
+Species	328	Rhyperior
+Species	329	Tangrowth
+Species	330	Electivire
+Species	331	Magmortar
+Species	332	Togekiss
+Species	333	Yanmega
+Species	334	Leafeon
+Species	335	Glaceon
+Species	336	Gliscor
+Species	337	Mamoswine
+Species	338	Porygon Z
+Species	339	Gallade
+Species	340	Dusknoir
+Species	341	Froslass
+Species	342	Rotom
+Species	343	Ferroseed
+Species	344	Ferrothorn
+Species	345	Stunfisk
+Species	346	Pawniard
+Species	347	Bisharp
+Species	348	Zorua
+Species	349	Zoroark
+Species	350	Skrelp
+Species	351	Dragalge
+Species	352	Clauncher
+Species	353	Clawitzer
+Species	354	Sylveon
+Species	355	Pancham
+Species	356	Pangoro
+Species	357	Inkay
+Species	358	Malamar
+Species	359	Noibat
+Species	360	Noivern
+Species	361	Honedge
+Species	362	Doublade
+Species	363	Aegislash
+Species	364	Goomy
+Species	365	Sliggoo
+Species	366	Goodra
+Species	367	Rockruff
+Species	368	Lycanroc
+Species	369	Cutiefly
+Species	370	Ribombee
+Species	371	Pikipek
+Species	372	Trumbeak
+Species	373	Toucannon
+Species	374	Mimikyu
+Species	375	Sandygast
+Species	376	Palossand
+Species	377	Salandit
+Species	378	Salazzle
+Species	379	Mareanie
+Species	380	Toxapex
+Species	381	Turtonator
+Species	382	Dhelmise
+Species	383	Pincurchin
+Species	384	Falinks
+Species	385	Binacle
+Species	386	Barbaracle
+Species	387	Applin
+Species	388	Flapple
+Species	389	Appletun
+Species	390	Gimmighoul
+Species	391	Gholdengo
+Species	392	Annihilape
+Species	393	Dudunsparce
+Species	394	Farigiraf
+Species	395	Kingambit
+Species	396	Dipplin
+Species	397	Hydrapple
+Species	398	Charcadet
+Species	399	Armarouge
+Species	400	Ceruledge
+Species	401	Clodsire
+Species	402	Cursola
+Species	403	Perrserker
+Species	404	Sirfetchd
+Species	405	Mr Rime
+Species	406	Obstagoon
+Species	407	Overqwil
+Species	408	Sneasler
+Species	409	Kleavor
+Species	410	Ursaluna
+Species	411	Wyrdeer
+Species	412	Marshadow
+Species	413	Phione
+Species	414	Manaphy
+Species	415	Meltan
+Species	416	Melmetal
+Species	417	Mew
+Species	418	Unown
+Species	419	Lapras Partner
+Species	420	Rattata Alola
+Species	421	Raticate Alola
+Species	422	Raichu Alola
+Species	423	Sandshrew Alola
+Species	424	Sandslash Alola
+Species	425	Diglett Alola
+Species	426	Dugtrio Alola
+Species	427	Grimer Alola
+Species	428	Muk Alola
+Species	429	Geodude Alola
+Species	430	Graveler Alola
+Species	431	Golem Alola
+Species	432	Vulpix Alola
+Species	433	Ninetales Alola
+Species	434	Marowak Alola
+Species	435	Exeggutor Alola
+Species	436	Meowth Alola
+Species	437	Persian Alola
+Species	438	Ponyta Galar
+Species	439	Rapidash Galar
+Species	440	Farfetch D Galar
+Species	441	Mr  Mime Galar
+Species	442	Weezing Galar
+Species	443	Zigzagoon Galar
+Species	444	Linoone Galar
+Species	445	Stunfisk Galar
+Species	446	Corsola Galar
+Species	447	Meowth Galar
+Species	448	Slowpoke Galar
+Species	449	Slowbro Galar
+Species	450	Slowking Galar
+Species	451	Articuno Galar
+Species	452	Zapdos Galar
+Species	453	Moltres Galar
+Species	454	Growlithe Hisui
+Species	455	Arcanine Hisui
+Species	456	Voltorb Hisui
+Species	457	Electrode Hisui
+Species	458	Qwilfish Hisui
+Species	459	Sneasel Hisui
+Species	460	Zorua Hisui
+Species	461	Zoroark Hisui
+Species	462	Sliggoo Hisui
+Species	463	Goodra Hisui
+Species	464	Typhlosion Hisui
+Species	465	Wooper Paldea
+Species	466	Tauros Combat
+Species	467	Tauros Blaze
+Species	468	Tauros Aqua
+Species	469	Caterpie Valencia
+Species	470	Metapod Valencia
+Species	471	Butterfree Valencia
+Species	472	Oddish Valencia
+Species	473	Gloom Valencia
+Species	474	Vileplume Valencia
+Species	475	Bellossom Valencia
+Species	476	Bellsprout Valencia
+Species	477	Weepinbell Valencia
+Species	478	Victreebel Valencia
+Species	479	Paras Valencia
+Species	480	Parasect Valencia
+Species	481	Onix Crystal
+Species	482	Steelix Crystal
+Species	483	Ursaluna Bloodmoon
+Species	484	Dratini Partner
+Species	485	Eevee Partner
+Species	486	Pikachu Partner
+Species	487	Dragonair Partner
+Species	488	Dragonite Partner
+Species	489	Rockruff Own Tempo
+Species	490	Lycanroc Midnight
+Species	491	Lycanroc Dusk
+Species	492	Gimmighoul Roaming
+Species	493	Meowth Rocket
+Species	494	Rotom Heat
+Species	495	Rotom Wash
+Species	496	Rotom Frost
+Species	497	Rotom Fan
+Species	498	Rotom Mow
+Species	499	Aegislash Shield
+Species	500	Mimikyu Busted
+Species	501	Cherrim Sunshine
+Species	502	Charizard Mega X
+Species	503	Charizard Mega Y
+Species	504	Venusaur Mega
+Species	505	Blastoise Mega
+Species	506	Beedrill Mega
+Species	507	Pidgeot Mega
+Species	508	Raichu Mega X
+Species	509	Raichu Mega Y
+Species	510	Clefable Mega
+Species	511	Alakazam Mega
+Species	512	Victreebel Mega
+Species	513	Slowbro Mega
+Species	514	Gengar Mega
+Species	515	Kangaskhan Mega
+Species	516	Starmie Mega
+Species	517	Pinsir Mega
+Species	518	Gyarados Mega
+Species	519	Aerodactyl Mega
+Species	520	Dragonite Mega
+Species	521	Mewtwo Mega X
+Species	522	Mewtwo Mega Y
+Species	523	Meganium Mega
+Species	524	Feraligatr Mega
+Species	525	Ampharos Mega
+Species	526	Steelix Mega
+Species	527	Scizor Mega
+Species	528	Heracross Mega
+Species	529	Skarmory Mega
+Species	530	Houndoom Mega
+Species	531	Tyranitar Mega
+Species	532	Gardevoir Mega
+Species	533	Aggron Mega
+Species	534	Sharpedo Mega
+Species	535	Camerupt Mega
+Species	536	Altaria Mega
+Species	537	Banette Mega
+Species	538	Chimecho Mega
+Species	539	Glalie Mega
+Species	540	Latias Mega
+Species	541	Latios Mega
+Species	542	Lucario Mega
+Species	543	Lucario Mega Z
+Species	544	Gallade Mega
+Species	545	Froslass Mega
+Species	546	Malamar Mega
+Species	547	Barbaracle Mega
+Species	548	Dragalge Mega
+Species	549	Falinks Mega
+Species	550	Steelix Crystal Mega
+Species	551	Victreebel Valencia Mega
+Species	552	Marshadow Zenith
+Move	0	No Move
+Move	1	Pound
+Move	2	Karate Chop
+Move	3	Doubleslap
+Move	4	Comet Punch
+Move	5	Mega Punch
+Move	6	Pay Day
+Move	7	Fire Punch
+Move	8	Ice Punch
+Move	9	Thunderpunch
+Move	10	Scratch
+Move	11	Vicegrip
+Move	12	Guillotine
+Move	13	Razor Wind
+Move	14	Swords Dance
+Move	15	Cut
+Move	16	Gust
+Move	17	Wing Attack
+Move	18	Whirlwind
+Move	19	Fly
+Move	20	Bind
+Move	21	Slam
+Move	22	Vine Whip
+Move	23	Stomp
+Move	24	Double Kick
+Move	25	Mega Kick
+Move	26	Jump Kick
+Move	27	Rolling Kick
+Move	28	Sand Attack
+Move	29	Headbutt
+Move	30	Horn Attack
+Move	31	Fury Attack
+Move	32	Horn Drill
+Move	33	Tackle
+Move	34	Body Slam
+Move	35	Wrap
+Move	36	Take Down
+Move	37	Thrash
+Move	38	Double Edge
+Move	39	Tail Whip
+Move	40	Poison Sting
+Move	41	Twineedle
+Move	42	Pin Missile
+Move	43	Leer
+Move	44	Bite
+Move	45	Growl
+Move	46	Roar
+Move	47	Sing
+Move	48	Supersonic
+Move	49	Sonicboom
+Move	50	Disable
+Move	51	Acid
+Move	52	Ember
+Move	53	Flamethrower
+Move	54	Mist
+Move	55	Water Gun
+Move	56	Hydro Pump
+Move	57	Surf
+Move	58	Ice Beam
+Move	59	Blizzard
+Move	60	Psybeam
+Move	61	Bubblebeam
+Move	62	Aurora Beam
+Move	63	Hyper Beam
+Move	64	Peck
+Move	65	Drill Peck
+Move	66	Submission
+Move	67	Low Kick
+Move	68	Counter
+Move	69	Seismic Toss
+Move	70	Strength
+Move	71	Absorb
+Move	72	Mega Drain
+Move	73	Leech Seed
+Move	74	Growth
+Move	75	Razor Leaf
+Move	76	Solarbeam
+Move	77	Poisonpowder
+Move	78	Stun Spore
+Move	79	Sleep Powder
+Move	80	Petal Dance
+Move	81	String Shot
+Move	82	Dragon Rage
+Move	83	Fire Spin
+Move	84	Thundershock
+Move	85	Thunderbolt
+Move	86	Thunder Wave
+Move	87	Thunder
+Move	88	Rock Throw
+Move	89	Earthquake
+Move	90	Fissure
+Move	91	Dig
+Move	92	Toxic
+Move	93	Confusion
+Move	94	Psychic M
+Move	95	Hypnosis
+Move	96	Meditate
+Move	97	Agility
+Move	98	Quick Attack
+Move	99	Rage
+Move	100	Teleport
+Move	101	Night Shade
+Move	102	Mimic
+Move	103	Screech
+Move	104	Double Team
+Move	105	Recover
+Move	106	Harden
+Move	107	Minimize
+Move	108	Smokescreen
+Move	109	Confuse Ray
+Move	110	Withdraw
+Move	111	Defense Curl
+Move	112	Barrier
+Move	113	Light Screen
+Move	114	Haze
+Move	115	Reflect
+Move	116	Focus Energy
+Move	117	Bide
+Move	118	Metronome
+Move	119	Mirror Move
+Move	120	Selfdestruct
+Move	121	Egg Bomb
+Move	122	Lick
+Move	123	Smog
+Move	124	Sludge
+Move	125	Bone Club
+Move	126	Fire Blast
+Move	127	Waterfall
+Move	128	Clamp
+Move	129	Swift
+Move	130	Skull Bash
+Move	131	Spike Cannon
+Move	132	Constrict
+Move	133	Amnesia
+Move	134	Kinesis
+Move	135	Softboiled
+Move	136	Hi Jump Kick
+Move	137	Glare
+Move	138	Dream Eater
+Move	139	Poison Gas
+Move	140	Barrage
+Move	141	Leech Life
+Move	142	Lovely Kiss
+Move	143	Sky Attack
+Move	144	Transform
+Move	145	Bubble
+Move	146	Dizzy Punch
+Move	147	Spore
+Move	148	Flash
+Move	149	Psywave
+Move	150	Splash
+Move	151	Acid Armor
+Move	152	Crabhammer
+Move	153	Explosion
+Move	154	Fury Swipes
+Move	155	Bonemerang
+Move	156	Rest
+Move	157	Rock Slide
+Move	158	Hyper Fang
+Move	159	Sharpen
+Move	160	Conversion
+Move	161	Tri Attack
+Move	162	Super Fang
+Move	163	Slash
+Move	164	Substitute
+Move	165	Struggle
+Move	166	Sketch
+Move	167	Triple Kick
+Move	168	Thief
+Move	169	Spider Web
+Move	170	Mind Reader
+Move	171	Nightmare
+Move	172	Flame Wheel
+Move	173	Snore
+Move	174	Curse
+Move	175	Flail
+Move	176	Conversion2
+Move	177	Aeroblast
+Move	178	Cotton Spore
+Move	179	Reversal
+Move	180	Spite
+Move	181	Powder Snow
+Move	182	Protect
+Move	183	Mach Punch
+Move	184	Scary Face
+Move	185	Faint Attack
+Move	186	Sweet Kiss
+Move	187	Belly Drum
+Move	188	Sludge Bomb
+Move	189	Mud Slap
+Move	190	Octazooka
+Move	191	Spikes
+Move	192	Zap Cannon
+Move	193	Foresight
+Move	194	Destiny Bond
+Move	195	Perish Song
+Move	196	Icy Wind
+Move	197	Detect
+Move	198	Bone Rush
+Move	199	Lock On
+Move	200	Outrage
+Move	201	Sandstorm
+Move	202	Giga Drain
+Move	203	Endure
+Move	204	Charm
+Move	205	Rollout
+Move	206	False Swipe
+Move	207	Swagger
+Move	208	Milk Drink
+Move	209	Spark
+Move	210	Fury Cutter
+Move	211	Steel Wing
+Move	212	Mean Look
+Move	213	Attract
+Move	214	Sleep Talk
+Move	215	Heal Bell
+Move	216	Return
+Move	217	Present
+Move	218	Frustration
+Move	219	Safeguard
+Move	220	Pain Split
+Move	221	Sacred Fire
+Move	222	Magnitude
+Move	223	Dynamicpunch
+Move	224	Megahorn
+Move	225	Dragonbreath
+Move	226	Baton Pass
+Move	227	Encore
+Move	228	Pursuit
+Move	229	Rapid Spin
+Move	230	Sweet Scent
+Move	231	Iron Tail
+Move	232	Metal Claw
+Move	233	Vital Throw
+Move	234	Morning Sun
+Move	235	Synthesis
+Move	236	Moonlight
+Move	237	Hidden Power
+Move	238	Cross Chop
+Move	239	Twister
+Move	240	Rain Dance
+Move	241	Sunny Day
+Move	242	Crunch
+Move	243	Mirror Coat
+Move	244	Psych Up
+Move	245	Extremespeed
+Move	246	Ancientpower
+Move	247	Shadow Ball
+Move	248	Future Sight
+Move	249	Rock Smash
+Move	250	Whirlpool
+Move	251	Beat Up
+Move	252	Fake Out
+Move	253	Uproar
+Move	254	Stockpile
+Move	255	Spit Up
+Move	256	Swallow
+Move	257	Heat Wave
+Move	258	Hail
+Move	259	Torment
+Move	260	Flatter
+Move	261	Will O Wisp
+Move	262	Memento
+Move	263	Facade
+Move	264	Focus Punch
+Move	265	Smellingsalt
+Move	266	Nature Power
+Move	267	Charge
+Move	268	Taunt
+Move	269	Trick
+Move	270	Role Play
+Move	271	Wish
+Move	272	Assist
+Move	273	Ingrain
+Move	274	Superpower
+Move	275	Magic Coat
+Move	276	Recycle
+Move	277	Revenge
+Move	278	Brick Break
+Move	279	Yawn
+Move	280	Knock Off
+Move	281	Endeavor
+Move	282	Eruption
+Move	283	Skill Swap
+Move	284	Imprison
+Move	285	Refresh
+Move	286	Grudge
+Move	287	Snatch
+Move	288	Secret Power
+Move	289	Dive
+Move	290	Arm Thrust
+Move	291	Camouflage
+Move	292	Tail Glow
+Move	293	Luster Purge
+Move	294	Mist Ball
+Move	295	Featherdance
+Move	296	Teeter Dance
+Move	297	Blaze Kick
+Move	298	Mud Sport
+Move	299	Ice Ball
+Move	300	Needle Arm
+Move	301	Slack Off
+Move	302	Hyper Voice
+Move	303	Poison Fang
+Move	304	Crush Claw
+Move	305	Blast Burn
+Move	306	Hydro Cannon
+Move	307	Meteor Mash
+Move	308	Astonish
+Move	309	Weather Ball
+Move	310	Aromatherapy
+Move	311	Fake Tears
+Move	312	Air Cutter
+Move	313	Overheat
+Move	314	Odor Sleuth
+Move	315	Rock Tomb
+Move	316	Silver Wind
+Move	317	Metal Sound
+Move	318	Grasswhistle
+Move	319	Tickle
+Move	320	Cosmic Power
+Move	321	Water Spout
+Move	322	Signal Beam
+Move	323	Shadow Punch
+Move	324	Extrasensory
+Move	325	Sky Uppercut
+Move	326	Sand Tomb
+Move	327	Sheer Cold
+Move	328	Muddy Water
+Move	329	Bullet Seed
+Move	330	Aerial Ace
+Move	331	Icicle Spear
+Move	332	Iron Defense
+Move	333	Block
+Move	334	Howl
+Move	335	Dragon Claw
+Move	336	Frenzy Plant
+Move	337	Bulk Up
+Move	338	Bounce
+Move	339	Mud Shot
+Move	340	Poison Tail
+Move	341	Covet
+Move	342	Volt Tackle
+Move	343	Magical Leaf
+Move	344	Water Sport
+Move	345	Calm Mind
+Move	346	Leaf Blade
+Move	347	Dragon Dance
+Move	348	Rock Blast
+Move	349	Shock Wave
+Move	350	Water Pulse
+Move	351	Doom Desire
+Move	352	Psycho Boost
+Move	353	Roost
+Move	354	Gravity
+Move	355	Miracle Eye
+Move	356	Wake Up Slap
+Move	357	Hammer Arm
+Move	358	Gyro Ball
+Move	359	Healing Wish
+Move	360	Brine
+Move	361	Natural Gift
+Move	362	Feint
+Move	363	Pluck
+Move	364	Tailwind
+Move	365	Acupressure
+Move	366	Metal Burst
+Move	367	U Turn
+Move	368	Close Combat
+Move	369	Payback
+Move	370	Assurance
+Move	371	Embargo
+Move	372	Fling
+Move	373	Psycho Shift
+Move	374	Trump Card
+Move	375	Heal Block
+Move	376	Wring Out
+Move	377	Power Trick
+Move	378	Gastro Acid
+Move	379	Lucky Chant
+Move	380	Copycat
+Move	381	Power Swap
+Move	382	Guard Swap
+Move	383	Punishment
+Move	384	Last Resort
+Move	385	Worry Seed
+Move	386	Sucker Punch
+Move	387	Toxic Spikes
+Move	388	Heart Swap
+Move	389	Aqua Ring
+Move	390	Magnet Rise
+Move	391	Flare Blitz
+Move	392	Force Palm
+Move	393	Aura Sphere
+Move	394	Rock Polish
+Move	395	Poison Jab
+Move	396	Dark Pulse
+Move	397	Night Slash
+Move	398	Aqua Tail
+Move	399	Seed Bomb
+Move	400	Air Slash
+Move	401	X Scissor
+Move	402	Bug Buzz
+Move	403	Dragon Pulse
+Move	404	Dragon Rush
+Move	405	Power Gem
+Move	406	Drain Punch
+Move	407	Vacuum Wave
+Move	408	Focus Blast
+Move	409	Energy Ball
+Move	410	Brave Bird
+Move	411	Earth Power
+Move	412	Switcheroo
+Move	413	Giga Impact
+Move	414	Nasty Plot
+Move	415	Bullet Punch
+Move	416	Avalanche
+Move	417	Ice Shard
+Move	418	Shadow Claw
+Move	419	Thunder Fang
+Move	420	Ice Fang
+Move	421	Fire Fang
+Move	422	Shadow Sneak
+Move	423	Mud Bomb
+Move	424	Psycho Cut
+Move	425	Zen Headbutt
+Move	426	Mirror Shot
+Move	427	Flash Cannon
+Move	428	Rock Climb
+Move	429	Defog
+Move	430	Trick Room
+Move	431	Draco Meteor
+Move	432	Discharge
+Move	433	Lava Plume
+Move	434	Leaf Storm
+Move	435	Power Whip
+Move	436	Rock Wrecker
+Move	437	Cross Poison
+Move	438	Gunk Shot
+Move	439	Iron Head
+Move	440	Magnet Bomb
+Move	441	Stone Edge
+Move	442	Captivate
+Move	443	Stealth Rock
+Move	444	Grass Knot
+Move	445	Chatter
+Move	446	Judgment
+Move	447	Bug Bite
+Move	448	Charge Beam
+Move	449	Wood Hammer
+Move	450	Aqua Jet
+Move	451	Attack Order
+Move	452	Defend Order
+Move	453	Heal Order
+Move	454	Head Smash
+Move	455	Double Hit
+Move	456	Roar Of Time
+Move	457	Spacial Rend
+Move	458	Lunar Dance
+Move	459	Crush Grip
+Move	460	Magma Storm
+Move	461	Dark Void
+Move	462	Seed Flare
+Move	463	Ominous Wind
+Move	464	Shadow Force
+Move	465	Work Up
+Move	466	Dazzling Gleam
+Move	467	Low Sweep
+Move	468	Volt Switch
+Move	469	Scald
+Move	470	Snarl
+Move	471	Bulldoze
+Move	472	Grassy Terrain
+Move	473	Misty Terrain
+Move	474	Electric Terrain
+Move	475	Psychic Terrain
+Move	476	Psyshield Bash
+Move	477	Barb Barrage
+Move	478	Rage Fist
+Move	479	Twin Beam
+Move	480	Hyper Drill
+Move	481	Dragon Cheer
+Move	482	Phantom Force
+Move	483	Shell Side Arm
+Move	484	Chloroblast
+Move	485	Shadow Bone
+Move	486	Strange Steam
+Move	487	Raging Bull
+Move	488	Freezing Glare
+Move	489	Thunderous Kick
+Move	490	Fiery Wrath
+Move	491	Psystrike
+Move	492	Toxic Thread
+Move	493	Infernal Parade
+Move	494	Chilly Reception
+Move	495	Eerie Spell
+Move	496	Take Heart
+Move	497	Bitter Malice
+Move	498	Night Daze
+Move	499	Snap Trap
+Move	500	Parting Shot
+Move	501	Kings Shield
+Move	502	Topsy Turvy
+Move	503	Shelter
+Move	504	Beak Blast
+Move	505	Pollen Puff
+Move	506	Accelerock
+Move	507	Baneful Bunker
+Move	508	Shore Up
+Move	509	Shell Trap
+Move	510	Anchor Shot
+Move	511	Spectral Thief
+Move	512	Double Iron Bash
+Move	513	Grav Apple
+Move	514	Apple Acid
+Move	515	Obstruct
+Move	516	Meteor Assault
+Move	517	No Retreat
+Move	518	Zing Zap
+Move	519	Stone Axe
+Move	520	Blood Moon
+Move	521	Dire Claw
+Move	522	Armor Cannon
+Move	523	Bitter Blade
+Move	524	Kowtow Cleave
+Move	525	Make It Rain
+Move	526	Syrup Bomb
+Move	527	Fickle Beam
+Move	528	Snowscape
+Move	529	Draining Kiss
+Move	530	Fairy Wind
+Move	531	Play Rough
+Move	532	Baby Doll Eyes
+Move	533	Disarming Voice
+Move	534	Misty Explosion
+Move	535	Headlong Rush
+Move	536	Moonblast
+Move	537	Evo Boost
+Move	538	Vee Create
+Move	539	Hone Claws
+Move	540	Psyshock
+Move	541	Venoshock
+Move	542	Sacred Sword
+Move	543	Leaf Tornado
+Move	544	Cotton Guard
+Move	545	Hurricane
+Move	546	Quiver Dance
+Move	547	Flame Charge
+Move	548	Coil
+Move	549	Foul Play
+Move	550	Echoed Voice
+Move	551	Clear Smog
+Move	552	Shell Smash
+Move	553	Hex
+Move	554	Acrobatics
+Move	555	Struggle Bug
+Move	556	Dragon Tail
+Move	557	Wild Charge
+Move	558	Drill Run
+Move	559	Fiery Dance
+Move	560	Icicle Crash
+Move	561	Freeze Dry
+Move	562	Boomburst
+Move	563	Nuzzle
+Move	564	Leafage
+Move	565	Dragon Hammer
+Move	566	Psychic Fangs
+Move	567	Liquidation
+Move	568	Wave Crash
+Move	569	Helping Hand
+Item	0	No Item
+Item	1	Brightpowder
+Item	2	Moon Stone
+Item	3	Escape Rope
+Item	4	Repel
+Item	5	Fire Stone
+Item	6	Thunderstone
+Item	7	Water Stone
+Item	8	Lucky Punch
+Item	9	X Accuracy
+Item	10	Leaf Stone
+Item	11	Metal Powder
+Item	12	Poke Doll
+Item	13	Guard Spec
+Item	14	Super Repel
+Item	15	Max Repel
+Item	16	Dire Hit
+Item	17	X Attack
+Item	18	X Defend
+Item	19	X Speed
+Item	20	X Sp Atk
+Item	21	Quick Claw
+Item	22	Soft Sand
+Item	23	Sharp Beak
+Item	24	Poison Barb
+Item	25	Kings Rock
+Item	26	Silverpowder
+Item	27	Amulet Coin
+Item	28	Cleanse Tag
+Item	29	Mystic Water
+Item	30	Twistedspoon
+Item	31	Black Belt I
+Item	32	Blackglasses
+Item	33	Pink Bow
+Item	34	Leek
+Item	35	Smoke Ball
+Item	36	Nevermeltice
+Item	37	Magnet
+Item	38	Everstone
+Item	39	Spell Tag
+Item	40	Miracle Seed
+Item	41	Thick Club
+Item	42	Focus Band
+Item	43	Hard Stone
+Item	44	Lucky Egg
+Item	45	Charcoal
+Item	46	Scope Lens
+Item	47	Metal Coat
+Item	48	Dragon Fang
+Item	49	Leftovers
+Item	50	Dragon Scale
+Item	51	Berserk Gene
+Item	52	Flower Mail
+Item	53	Light Ball
+Item	54	Normal Box
+Item	55	Gorgeous Box
+Item	56	Sun Stone
+Item	57	Polkadot Bow
+Item	58	Up Grade
+Item	59	Surf Mail
+Item	60	Litebluemail
+Item	61	Portraitmail
+Item	62	Lovely Mail
+Item	63	Eon Mail
+Item	64	Morph Mail
+Item	65	Bluesky Mail
+Item	66	Music Mail
+Item	67	Mirage Mail
+Item	68	Shiny Stone
+Item	69	Dusk Stone
+Item	70	Dawn Stone
+Item	71	Ice Stone
+Item	72	Blk Augurite
+Item	73	Peat Block
+Item	74	Sweet Apple
+Item	75	Tart Apple
+Item	76	Syrupy Apple
+Item	77	Galar Cuff
+Item	78	Galar Wreath
+Item	79	Holy Armor
+Item	80	Cursed Armor
+Item	81	Electirizer
+Item	82	Magmarizer
+Item	83	Protector
+Item	84	Dubious Disc
+Item	85	Oval Stone
+Item	86	Prism Scale
+Item	87	Razor Claw
+Item	88	Razor Fang
+Item	89	Reaper Cloth
+Item	90	Linking Cord
+Item	91	Fairyfeather
+Item	92	Quick Powder
+Item	93	Eviolite
+Item	94	Soul Dew
+Item	95	Soothe Bell
+Item	96	Mirror Herb
+Item	97	Mental Herb
+Item	98	Power Herb
+Item	99	White Herb
+Item	100	Full Incense
+Item	101	Lax Incense
+Item	102	Luck Incense
+Item	103	Odd Incense
+Item	104	Pure Incense
+Item	105	Rock Incense
+Item	106	Rose Incense
+Item	107	Sea Incense
+Item	108	Wave Incense
+Item	109	Macho Brace
+Item	110	Power Anklet
+Item	111	Power Band
+Item	112	Power Belt
+Item	113	Power Bracer
+Item	114	Power Lens
+Item	115	Power Weight
+Item	116	X Sp Def
+Item	117	Leader Crest
+Item	118	Grassy Block
+Item	119	Fiery Block
+Item	120	Chilly Block
+Item	121	Zappy Block
+Item	122	Lovely Block
+Item	123	Crunchyblock
+Item	124	Aurora Orb
+Item	125	X Evade
+Item	126	Glitter Mail
+Item	127	Tropic Mail
+Item	128	Breeze Mail
+Item	129	Postcard
+Item	130	Rocket Mail
+Item	131	Gold Mail
+Item	132	Zigzag Mail
+Item	133	Lure
+Item	134	Super Lure
+Item	135	Max Lure
+Item	136	Meltan Candy
+Item	137	Eevium
+Item	138	Destiny Knot
+Item	139	Ability Shield
+Item	140	Air Balloon
+Item	141	Assault Vest
+Item	142	Big Root
+Item	143	Binding Band
+Item	144	Blunder Policy
+Item	145	Choice Band
+Item	146	Choice Scarf
+Item	147	Choice Specs
+Item	148	Clear Amulet
+Item	149	Covert Cloak
+Item	150	Damp Rock
+Item	151	Eject Button
+Item	152	Eject Pack
+Item	153	Expert Belt
+Item	154	Flame Orb
+Item	155	Float Stone
+Item	156	Focus Sash
+Item	157	Grip Claw
+Item	158	Heat Rock
+Item	159	Heavy Duty Boots
+Item	160	Icy Rock
+Item	161	Iron Ball
+Item	162	Lagging Tail
+Item	163	Life Orb
+Item	164	Light Clay
+Item	165	Loaded Dice
+Item	166	Metronome I
+Item	167	Muscle Band
+Item	168	Protective Pads
+Item	169	Punching Glove
+Item	170	Red Card
+Item	171	Ring Target
+Item	172	Rocky Helmet
+Item	173	Room Service
+Item	174	Safety Goggles
+Item	175	Shed Shell
+Item	176	Smooth Rock
+Item	177	Sticky Barb
+Item	178	Terrain Extender
+Item	179	Throat Spray
+Item	180	Toxic Orb
+Item	181	Utility Umbrella
+Item	182	Wide Lens
+Item	183	Wise Glasses
+Item	184	Zoom Lens
+Item	185	Luminous Moss
+Item	186	Absorb Bulb
+Item	187	Cell Battery
+Item	188	Snowball
+Item	189	Weakness Policy
+Item	190	Adrenaline Orb
+Item	191	Electric Seed
+Item	192	Grassy Seed
+Item	193	Misty Seed
+Item	194	Psychic Seed
+Item	195	Black Sludge
+Item	196	Shell Bell
+Item	197	Charizardite X
+Item	198	Charizardite Y
+Item	199	Venusaurite
+Item	200	Blastoisinite
+Item	201	Beedrillite
+Item	202	Pidgeotite
+Item	203	Raichunite X
+Item	204	Raichunite Y
+Item	205	Clefablite
+Item	206	Alakazite
+Item	207	Victreebelite
+Item	208	Slowbronite
+Item	209	Gengarite
+Item	210	Kangaskhanite
+Item	211	Starminite
+Item	212	Pinsirite
+Item	213	Gyaradosite
+Item	214	Aerodactylite
+Item	215	Dragoninite
+Item	216	Mewtwonite X
+Item	217	Mewtwonite Y
+Item	218	Meganiumite
+Item	219	Feraligite
+Item	220	Ampharosite
+Item	221	Steelixite
+Item	222	Scizorite
+Item	223	Heracronite
+Item	224	Skarmorite
+Item	225	Houndoominite
+Item	226	Tyranitarite
+Item	227	Gardevoirite
+Item	228	Aggronite
+Item	229	Sharpedonite
+Item	230	Cameruptite
+Item	231	Altarianite
+Item	232	Banettite
+Item	233	Chimechite
+Item	234	Glalitite
+Item	235	Latiasite
+Item	236	Latiosite
+Item	237	Lucarionite
+Item	238	Lucarionite Z
+Item	239	Galladite
+Item	240	Froslassite
+Item	241	Malamarite
+Item	242	Barbaracite
+Item	243	Dragalgite
+Item	244	Falinksite
+Item	245	Zenith Orb
+Item	246	Magic Powder
+Item	256	Skateboard
+Item	257	Coin Case
+Item	258	Itemfinder
+Item	259	Bamboo Rod
+Item	260	Good Rod
+Item	261	Super Rod
+Item	262	Unused Item 0106
+Item	263	Secretpotion
+Item	264	S S Ticket
+Item	265	Mystery Egg
+Item	266	Clear Bell
+Item	267	Silver Wing
+Item	268	Gs Ball Key
+Item	269	Blue Card
+Item	270	Card Key
+Item	271	Machine Part
+Item	272	Egg Ticket
+Item	273	Lost Item
+Item	274	Basement Key
+Item	275	Pass
+Item	276	Squirtbottle
+Item	277	Rainbow Wing
+Item	278	Secret Stash
+Item	279	Sea Map
+Item	280	Berry Log
+Item	281	Excel Scope
+Item	282	Shiny Charm
+Item	283	Oval Charm
+Item	284	Exp Charm
+Item	285	Catching Charm
+Item	286	Exp Share
+Item	287	Gold Statue
+Item	288	Old Amber
+Item	289	Old Sea Map
+Item	290	Pokescan
+Item	291	Shell Box
+Item	292	Mega Charm
+Item	512	Master Ball
+Item	513	Ultra Ball
+Item	514	Great Ball
+Item	515	Poke Ball
+Item	516	Safari Ball
+Item	517	Net Ball
+Item	518	Dive Ball
+Item	519	Nest Ball
+Item	520	Repeat Ball
+Item	521	Timer Ball
+Item	522	Luxury Ball
+Item	523	Premier Ball
+Item	524	Fast Ball
+Item	525	Level Ball
+Item	526	Lure Ball
+Item	527	Heavy Ball
+Item	528	Love Ball
+Item	529	Friend Ball
+Item	530	Moon Ball
+Item	531	Park Ball
+Item	532	Sport Ball
+Item	533	Dusk Ball
+Item	534	Heal Ball
+Item	535	Quick Ball
+Item	536	Cherish Ball
+Item	537	Dream Ball
+Item	538	Beast Ball
+Item	539	Strange Ball
+Item	540	Poke Ball H
+Item	541	Great Ball H
+Item	542	Ultra Ball H
+Item	543	Heavy Ball H
+Item	544	Leaden Ball
+Item	545	Gigaton Ball
+Item	546	Feather Ball
+Item	547	Wing Ball
+Item	548	Jet Ball
+Item	549	Origin Ball
+Item	550	Rocket Ball
+Item	551	Gs Ball
+Item	768	Red Apricorn
+Item	769	Blu Apricorn
+Item	770	Ylw Apricorn
+Item	771	Grn Apricorn
+Item	772	Wht Apricorn
+Item	773	Blk Apricorn
+Item	774	Pnk Apricorn
+Item	775	Brn Apricorn
+Item	776	Pecha Berry
+Item	777	Cheri Berry
+Item	778	Aspear Berry
+Item	779	Rawst Berry
+Item	780	Persim Berry
+Item	781	Chesto Berry
+Item	782	Lum Berry
+Item	783	Leppa Berry
+Item	784	Oran Berry
+Item	785	Sitrus Berry
+Item	786	Figy Berry
+Item	787	Wiki Berry
+Item	788	Mago Berry
+Item	789	Aguav Berry
+Item	790	Iapapa Berry
+Item	791	Pomeg Berry
+Item	792	Kelpsy Berry
+Item	793	Qualot Berry
+Item	794	Hondew Berry
+Item	795	Grepa Berry
+Item	796	Tamato Berry
+Item	797	Occa Berry
+Item	798	Passho Berry
+Item	799	Wacan Berry
+Item	800	Rindo Berry
+Item	801	Yache Berry
+Item	802	Chople Berry
+Item	803	Kebia Berry
+Item	804	Shuca Berry
+Item	805	Coba Berry
+Item	806	Payapa Berry
+Item	807	Tanga Berry
+Item	808	Charti Berry
+Item	809	Kasib Berry
+Item	810	Haban Berry
+Item	811	Colbur Berry
+Item	812	Babiri Berry
+Item	813	Chilan Berry
+Item	814	Roseli Berry
+Item	815	Liechi Berry
+Item	816	Ganlon Berry
+Item	817	Salac Berry
+Item	818	Petaya Berry
+Item	819	Apicot Berry
+Item	820	Lansat Berry
+Item	821	Starf Berry
+Item	822	Kee Berry
+Item	823	Marangaberry
+Item	824	Enigma Berry
+Item	825	Micle Berry
+Item	826	Custap Berry
+Item	827	Jaboca Berry
+Item	828	Rowap Berry
+Item	829	Eggant Berry
+Item	830	Nionio Berry
+Item	831	Hopo Berry
+Item	832	Pumkin Berry
+Item	833	Reped Berry
+Item	834	Yago Berry
+Item	835	Drash Berry
+Item	836	Razz Berry
+Item	837	Bluk Berry
+Item	838	Nanab Berry
+Item	839	Wepear Berry
+Item	840	Pinap Berry
+Item	841	Cornn Berry
+Item	842	Magost Berry
+Item	843	Rabuta Berry
+Item	844	Nomel Berry
+Item	845	Spelon Berry
+Item	846	Pamtre Berry
+Item	847	Watmel Berry
+Item	848	Durin Berry
+Item	849	Belue Berry
+Item	850	Strib Berry
+Item	851	Zukiho Berry
+Item	852	Nutpea Berry
+Item	853	Raok Berry
+Item	854	Garic Berry
+Item	855	Pototo Berry
+Item	856	Pinkan Berry
+Item	1024	Antidote
+Item	1025	Burn Heal
+Item	1026	Ice Heal
+Item	1027	Awakening
+Item	1028	Parlyz Heal
+Item	1029	Full Restore
+Item	1030	Max Potion
+Item	1031	Hyper Potion
+Item	1032	Super Potion
+Item	1033	Potion
+Item	1034	Max Elixir
+Item	1035	Hp Up
+Item	1036	Protein
+Item	1037	Iron
+Item	1038	Carbos
+Item	1039	Calcium
+Item	1040	Rare Candy
+Item	1041	Full Heal
+Item	1042	Revive
+Item	1043	Max Revive
+Item	1044	Fresh Water
+Item	1045	Soda Pop
+Item	1046	Lemonade
+Item	1047	Pp Up
+Item	1048	Ether
+Item	1049	Max Ether
+Item	1050	Elixir
+Item	1051	Moomoo Milk
+Item	1052	Ragecandybar
+Item	1053	Energypowder
+Item	1054	Energy Root
+Item	1055	Heal Powder
+Item	1056	Revival Herb
+Item	1057	Zinc
+Item	1058	Berry Juice
+Item	1059	Sacred Ash
+Item	1060	Pp Max
+Item	1061	Pewter Arare
+Item	1062	Seventh Heaven
+Item	1063	Lonely Mint
+Item	1064	Adamant Mint
+Item	1065	Naughty Mint
+Item	1066	Brave Mint
+Item	1067	Bold Mint
+Item	1068	Impish Mint
+Item	1069	Lax Mint
+Item	1070	Relaxed Mint
+Item	1071	Modest Mint
+Item	1072	Mild Mint
+Item	1073	Rash Mint
+Item	1074	Quiet Mint
+Item	1075	Calm Mint
+Item	1076	Gentle Mint
+Item	1077	Careful Mint
+Item	1078	Sassy Mint
+Item	1079	Timid Mint
+Item	1080	Hasty Mint
+Item	1081	Jolly Mint
+Item	1082	Naive Mint
+Item	1083	Serious Mint
+Item	1084	Hardy Mint
+Item	1085	Docile Mint
+Item	1086	Bashful Mint
+Item	1087	Quirky Mint
+Item	1088	Ability Up
+Item	1089	Pink Cure
+Item	1090	Exp Candy Xs
+Item	1091	Exp Candy S
+Item	1092	Exp Candy M
+Item	1093	Exp Candy L
+Item	1094	Exp Candy Xl
+Item	1095	Ability Plus
+Item	1280	Nugget
+Item	1281	Silver Leaf
+Item	1282	Gold Leaf
+Item	1283	Tinymushroom
+Item	1284	Big Mushroom
+Item	1285	Slowpoketail
+Item	1286	Pearl
+Item	1287	Big Pearl
+Item	1288	Stardust
+Item	1289	Star Piece
+Item	1290	Brick Piece
+Item	1291	Heart Scale
+Item	1292	Blue Shard
+Item	1293	Green Shard
+Item	1294	Red Shard
+Item	1295	Yellow Shard
+Item	1296	Rare Bone
+Item	1297	Balmmushroom
+Item	1298	Big Nugget
+Item	1299	Comet Shard
+Item	1300	Pearl String
+Item	1301	Beach Glass
+Item	1302	Pretty Shell
+Item	1303	Tiny Bamboo
+Item	1304	Big Bamboo
+Item	1305	Spider Silk
+Item	1306	Ancient Vase
+Item	1307	Ancient Cup
+Item	1308	Ancient Jar
+Item	1309	Clay Shard
+Item	1310	Huge Crystal
+Item	1311	Large Jade
+Item	1312	Big Emerald
+Item	1313	Giant Ruby
+Item	1314	Big Sapphire
+Item	1315	Big Amethyst
+Item	1316	Huge Topaz
+Item	1317	Large Garnet
+Item	1318	Giant Onyx
+Item	1319	Huge Diamond
+Item	1320	Silver Cap
+Item	1321	Gold Cap
+Item	1322	Gold Dust
+Item	1323	Legacy Gold Statue
+Item	1324	Honey
+Item	1325	Sweet Honey
+Item	1326	Candytruffle
+Item	1536	TM Focus Punch
+Item	1537	TM Dragon Claw
+Item	1538	TM Water Pulse
+Item	1539	TM Calm Mind
+Item	1540	TM Signal Beam
+Item	1541	TM Toxic
+Item	1542	TM Hail
+Item	1543	TM Bulk Up
+Item	1544	TM Bullet Seed
+Item	1545	TM Work Up
+Item	1546	TM Sunny Day
+Item	1547	TM Taunt
+Item	1548	TM Ice Beam
+Item	1549	TM Blizzard
+Item	1550	TM Hyper Beam
+Item	1551	TM Light Screen
+Item	1552	TM Protect
+Item	1553	TM Rain Dance
+Item	1554	TM Giga Drain
+Item	1555	TM Safeguard
+Item	1556	TM Dazzling Gleam
+Item	1557	TM Solarbeam
+Item	1558	TM Iron Tail
+Item	1559	TM Thunderbolt
+Item	1560	TM Thunder
+Item	1561	TM Earthquake
+Item	1562	TM Low Sweep
+Item	1563	TM Dig
+Item	1564	TM Psychic M
+Item	1565	TM Shadow Ball
+Item	1566	TM Brick Break
+Item	1567	TM Double Team
+Item	1568	TM Reflect
+Item	1569	TM Shock Wave
+Item	1570	TM Flamethrower
+Item	1571	TM Sludge Bomb
+Item	1572	TM Sandstorm
+Item	1573	TM Fire Blast
+Item	1574	TM Rock Tomb
+Item	1575	TM Aerial Ace
+Item	1576	TM Torment
+Item	1577	TM Facade
+Item	1578	TM Volt Switch
+Item	1579	TM Rest
+Item	1580	TM Attract
+Item	1581	TM Thief
+Item	1582	TM Steel Wing
+Item	1583	TM Skill Swap
+Item	1584	TM Scald
+Item	1585	TM Overheat
+Item	1586	TM Roost
+Item	1587	TM Focus Blast
+Item	1588	TM Energy Ball
+Item	1589	TM False Swipe
+Item	1590	TM Brine
+Item	1591	TM Fling
+Item	1592	TM Charge Beam
+Item	1593	TM Endure
+Item	1594	TM Dragon Pulse
+Item	1595	TM Drain Punch
+Item	1596	TM Will O Wisp
+Item	1597	TM Bug Buzz
+Item	1598	TM Nasty Plot
+Item	1599	TM Explosion
+Item	1600	TM Shadow Claw
+Item	1601	TM Payback
+Item	1602	TM Recycle
+Item	1603	TM Giga Impact
+Item	1604	TM Rock Polish
+Item	1605	TM Flash
+Item	1606	TM Stone Edge
+Item	1607	TM Avalanche
+Item	1608	TM Thunder Wave
+Item	1609	TM Gyro Ball
+Item	1610	TM Swords Dance
+Item	1611	TM Stealth Rock
+Item	1612	TM Psych Up
+Item	1613	TM Snarl
+Item	1614	TM Dark Pulse
+Item	1615	TM Rock Slide
+Item	1616	TM X Scissor
+Item	1617	TM Sleep Talk
+Item	1618	TM Bulldoze
+Item	1619	TM Poison Jab
+Item	1620	TM Dream Eater
+Item	1621	TM Grass Knot
+Item	1622	TM Swagger
+Item	1623	TM Pluck
+Item	1624	TM U Turn
+Item	1625	TM Substitute
+Item	1626	TM Flash Cannon
+Item	1627	TM Trick Room
+Item	1628	HM Cut
+Item	1629	HM Fly
+Item	1630	HM Surf
+Item	1631	HM Strength
+Item	1632	HM Whirlpool
+Item	1633	HM Rock Smash
+Item	1634	HM Waterfall
+Item	1635	HM Dive
+Item	1636	HM Rock Climb
